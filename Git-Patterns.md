@@ -1,4 +1,4 @@
-### Branch pattern
+# Branch pattern
 [feature/hotfix/bugfix/refactor]/APPC-XXX_something_xpto
 
 ### Commit pattern
