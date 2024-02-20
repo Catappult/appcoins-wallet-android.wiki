@@ -1,10 +1,8 @@
 **Branch pattern**
-
-[feature/hotfix/bugfix/refactor]/APPC-XXX_something_xpto
+* [feature/hotfix/bugfix/refactor]/APPC-XXX_something_xpto
 
 **Commit pattern**
-
-type(scope): description, Ex: feat/fix(APPC-XXX): [add/remove/fix/refactor] button xpto
+* type(scope): description, Ex: feat/fix(APPC-XXX): [add/remove/fix/refactor] button xpto
 
 **Branchs and PRs flow**
 
