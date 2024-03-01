@@ -9,5 +9,5 @@
 
 **Rules**
 * Always do rebase to sync feature branch with dev. Merge is just to merge branches.
-* PRs needs to be completely filled to be reviewed.
+* PRs needs to be _Ready for review_ and completely filled to be reviewed.
 * To execute a failed Jenkins pipeline again, just comment _**run-jenkins-build**_ on PR.
